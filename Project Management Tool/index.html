@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini Project Manager</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <h1>Mini Project Manager</h1>
+  </header>
+
+  <main class="container">
+    <section class="create-panel">
+      <h2>Create Project</h2>
+      <input id="projectName" placeholder="Project name" />
+      <button id="addProjectBtn" class="btn primary">Add Project</button>
+    </section>
+
+    <section class="projects-list" id="projectsList">
+      <!-- Projects will be injected here -->
+    </section>
+  </main>
+
+  <!-- Task modal -->
+  <div id="taskModal" class="modal hidden">
+    <div class="modal-inner">
+      <h3 id="modalTitle">Add Task</h3>
+      <input id="taskTitle" placeholder="Task title" />
+      <input id="taskAssignee" placeholder="Assignee (name/email)" />
+      <input id="taskDeadline" type="date" />
+      <select id="taskStatus">
+        <option value="todo">To Do</option>
+        <option value="inprogress">In Progress</option>
+        <option value="done">Done</option>
+      </select>
+      <div class="modal-actions">
+        <button id="saveTaskBtn" class="btn primary">Save</button>
+        <button id="cancelTaskBtn" class="btn">Cancel</button>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <small>Demo app • Data saved locally in your browser</small>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

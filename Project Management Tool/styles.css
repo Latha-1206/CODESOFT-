@@ -1,0 +1,63 @@
+:root{
+  --accent:#2563eb;
+  --muted:#6b7280;
+  --bg:#f8fafc;
+  --card:#ffffff;
+}
+*{box-sizing:border-box}
+body{
+  margin:0;
+  font-family:Inter, Poppins, system-ui, sans-serif;
+  background:var(--bg);
+  color:#0f172a;
+}
+.header{
+  background:var(--card);
+  padding:14px 18px;
+  box-shadow:0 2px 8px rgba(2,6,23,0.06);
+}
+.header h1{margin:0; color:var(--accent)}
+.container{max-width:1000px; margin:18px auto; padding:0 16px}
+.create-panel{
+  background:var(--card);
+  padding:12px;
+  border-radius:10px;
+  display:flex;
+  gap:10px;
+  align-items:center;
+}
+.create-panel input{flex:1; padding:8px 10px; border-radius:8px; border:1px solid #e6edf3}
+.btn{padding:8px 12px; border-radius:8px; border:1px solid #e6edf3; background:transparent; cursor:pointer}
+.btn.primary{background:var(--accent); color:white; border:none}
+.projects-list{margin-top:16px; display:grid; gap:12px}
+.project-card{
+  background:var(--card);
+  padding:12px;
+  border-radius:10px;
+  box-shadow:0 6px 12px rgba(2,6,23,0.04);
+  display:flex; flex-direction:column; gap:10px;
+}
+.project-header{display:flex; justify-content:space-between; align-items:center; gap:10px}
+.proj-title{font-weight:700}
+.progress-bar{height:10px; background:#e6eefc; border-radius:8px; overflow:hidden}
+.progress-inner{height:100%; background:linear-gradient(90deg,var(--accent),#60a5fa); width:0%}
+.tasks{display:flex; flex-direction:column; gap:8px; margin-top:6px}
+.task{
+  display:flex; justify-content:space-between; gap:8px; padding:8px; border-radius:8px;
+  border:1px solid #eef2ff; align-items:center;
+}
+.task .meta{flex:1}
+.tag{font-size:12px; padding:5px 8px; border-radius:999px; background:#eef2ff; color:var(--accent); margin-left:6px}
+.small{font-size:13px; color:var(--muted)}
+.task-controls{display:flex; gap:6px; align-items:center}
+.modal{position:fixed; inset:0; display:flex; align-items:center; justify-content:center; background:rgba(2,6,23,0.35); z-index:50}
+.modal-inner{background:var(--card); padding:14px; border-radius:12px; width:320px; display:flex; flex-direction:column; gap:8px}
+.hidden{display:none}
+.modal-inner input, .modal-inner select{padding:8px; border-radius:8px; border:1px solid #e6edf3}
+.modal-actions{display:flex; gap:8px; justify-content:flex-end}
+.footer{text-align:center; padding:12px; color:var(--muted); margin-top:12px}
+
+/* responsive */
+@media (max-width:640px){
+  .projects-list{grid-auto-rows:auto}
+}

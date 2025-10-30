@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Job Board</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header>
+    <h1>Job Board</h1>
+    <p>Find your dream job today!</p>
+  </header>
+
+  <section class="search-section">
+    <input type="text" id="search" placeholder="Search for a job...">
+    <button onclick="searchJobs()">Search</button>
+  </section>
+
+  <section id="job-list">
+    <h2>Available Jobs</h2>
+    <div class="job">
+      <h3>Frontend Developer</h3>
+      <p><strong>Company:</strong> Tech Solutions</p>
+      <p><strong>Location:</strong> Remote</p>
+      <button onclick="applyJob('Frontend Developer')">Apply Now</button>
+    </div>
+
+    <div class="job">
+      <h3>Data Analyst</h3>
+      <p><strong>Company:</strong> DataVision</p>
+      <p><strong>Location:</strong> Bangalore</p>
+      <button onclick="applyJob('Data Analyst')">Apply Now</button>
+    </div>
+
+    <div class="job">
+      <h3>Web Designer</h3>
+      <p><strong>Company:</strong> Creative Minds</p>
+      <p><strong>Location:</strong> Hyderabad</p>
+      <button onclick="applyJob('Web Designer')">Apply Now</button>
+    </div>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Job Board | All Rights Reserved</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

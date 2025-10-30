@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Mini E-Commerce</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="brand">MyShop</div>
+    <div class="nav">
+      <input id="search" type="search" placeholder="Search products..." />
+      <button id="cartBtn">Cart (<span id="cartCount">0</span>)</button>
+    </div>
+  </header>
+
+  <main class="container">
+    <section id="products" class="products-grid"></section>
+  </main>
+
+  <!-- Cart Drawer -->
+  <aside id="cartDrawer" class="cart-drawer hidden">
+    <h2>Your Cart</h2>
+    <div id="cartItems" class="cart-items"></div>
+    <div class="cart-footer">
+      <div class="total">Total: ₹<span id="cartTotal">0</span></div>
+      <button id="checkoutBtn">Checkout</button>
+      <button id="clearCartBtn" class="muted">Clear Cart</button>
+      <button id="closeCart" class="muted">Close</button>
+    </div>
+  </aside>
+
+  <!-- Product Modal -->
+  <div id="modal" class="modal hidden">
+    <div class="modal-content">
+      <button id="closeModal" class="close">&times;</button>
+      <img id="modalImg" src="" alt="product" />
+      <h3 id="modalTitle"></h3>
+      <p id="modalDesc"></p>
+      <div class="price">Price: ₹<span id="modalPrice"></span></div>
+      <button id="addToCartFromModal">Add to Cart</button>
+    </div>
+  </div>
+
+  <footer class="site-footer">
+    <p>&copy; 2025 MyShop — Demo e-commerce (no real payments)</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
